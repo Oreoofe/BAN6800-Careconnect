@@ -1,0 +1,122 @@
+Registry store URI not provided. Using backend store URI.
+[MLflow] Security middleware enabled with default settings (localhost-only). To allow connections from other hosts, use --host 0.0.0.0 and configure --allowed-hosts and --cors-allowed-origins.
+2026/12/02 02:05:44 INFO mlflow.server.jobs.executor_registry: Available backends after discovery: docker, local
+2026/12/02 02:05:44 INFO mlflow.server.jobs.executor_registry: Job executor backend 'local' passed requirements check
+2026/12/02 02:05:44 INFO:     Uvicorn running on http://127.0.0.1:5055 (Press CTRL+C to quit)
+2026/12/02 02:05:44 INFO:     Started parent process [3289]
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+2026/12/02 02:05:48 INFO:     Started server process [3294]
+2026/12/02 02:05:48 INFO:     Waiting for application startup.
+2026/12/02 02:05:48 INFO:     Started server process [3292]
+2026/12/02 02:05:48 INFO:     Waiting for application startup.
+2026/12/02 02:05:49 INFO:     Started server process [3293]
+2026/12/02 02:05:49 INFO:     Waiting for application startup.
+2026/12/02 02:05:49 INFO:     Application startup complete.
+2026/12/02 02:05:49 INFO:     Application startup complete.
+2026/12/02 02:05:49 INFO:     Application startup complete.
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/mlflow/server/fastapi_app.py:24: StarletteDeprecationWarning: starlette.middleware.wsgi is deprecated and will be removed in a future release. Please refer to https://github.com/abersheeran/a2wsgi as a replacement.
+  from starlette.middleware.wsgi import WSGIResponder, build_environ
+2026/12/02 02:05:50 INFO:     Started server process [3295]
+2026/12/02 02:05:50 INFO:     Waiting for application startup.
+2026/12/02 02:05:50 INFO:     Application startup complete.
+2026/12/02 02:05:50 INFO:     127.0.0.1:51696 - "GET /health HTTP/1.1" 200 OK
+2026/12/02 02:05:54 INFO mlflow.server.jobs.utils: Registered online_scoring_scheduler periodic task (runs every 1 minute)
+2026/12/02 02:05:54 INFO mlflow.server.jobs.utils: Registered trace_archival_scheduler periodic task (polls every 1 minute and no-ops when trace archival is disabled or unconfigured)
+2026/12/02 02:05:54 INFO mlflow.server.jobs.utils: Registered issue_detection_scheduler periodic task (polls every 15 minutes and no-ops when no experiment has a detection schedule)
+2026/12/02 02:05:55 INFO mlflow.server.jobs.utils: SQL trace rollup scheduler was not registered because rollups are disabled
+2026/12/02 02:05:55 INFO:     127.0.0.1:51712 - "GET / HTTP/1.1" 200 OK
+2026/12/02 02:05:55 INFO:     127.0.0.1:51712 - "GET /static-files/static/js/main.00d66947.js HTTP/1.1" 200 OK
+2026/12/02 02:05:55 INFO:     127.0.0.1:51726 - "GET /static-files/static/css/main.b0f58ef9.css HTTP/1.1" 200 OK
+2026/12/02 02:05:55 INFO:     127.0.0.1:51726 - "GET /static-files/TelemetryLogger.telemetry-worker.d0f8ea2c83c08b63528f.worker.js HTTP/1.1" 200 OK
+2026/12/02 02:05:55 INFO:     127.0.0.1:51726 - "GET /ajax-api/3.0/mlflow/ui-telemetry HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /ajax-api/3.0/mlflow/server-info HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51712 - "GET /static-files/static/js/6507.352ad2e0.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51728 - "GET /static-files/static/css/3015.24118451.chunk.css HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/9861.2d6b3bae.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51712 - "GET /static-files/static/js/3015.56f90096.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/353.df7e2039.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /static-files/static/js/1616.3425b984.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/3586.499edb1b.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /ajax-api/2.0/mlflow/users/current HTTP/1.1" 404 Not Found
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /ajax-api/3.0/mlflow/assistant/config HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /ajax-api/3.0/mlflow/assistant/providers HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/3198.bb9ac57b.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/4863.c17ad67f.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /static-files/static/js/7340.27a16a3f.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/8503.9d34794c.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/9848.4169dd85.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /static-files/static/css/5343.b4cc2aa3.chunk.css HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/855.c7e4c8a6.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/8209.4825d7ad.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /static-files/static/js/9360.f696c64b.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/2071.ce0e158c.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/9837.b3b3b287.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/7182.3ef844cf.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/2369.415f0230.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /static-files/static/js/9867.768a39b1.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/3121.3be60de2.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/8484.db1876bb.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/4751.94bc6db7.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/8739.c191b2a3.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51754 - "GET /static-files/static/js/3793.0117dc93.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/3569.b70453bd.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/4298.c8dc6f68.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/js/3878.4c566b05.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/5343.bbb1f624.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51712 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51712 - "GET /ajax-api/2.0/mlflow/experiments/get?experiment_id=1 HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "POST /ajax-api/2.0/mlflow/experiments/search-datasets HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51712 - "GET /static-files/static/js/2685.2f8f1b38.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /static-files/static/js/1372.38a0e73a.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51726 - "GET /static-files/static/css/2685.f073c5c3.chunk.css HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51728 - "POST /graphql HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "GET /ajax-api/2.0/mlflow/gateway-proxy?gateway_path=api%2F2.0%2Fendpoints%2F HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "POST /ajax-api/2.0/mlflow/logged-models/search HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51742 - "GET /ajax-api/2.0/mlflow/gateway-proxy?gateway_path=api%2F2.0%2Fendpoints%2F HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51738 - "POST /ajax-api/2.0/mlflow/experiments/search-datasets HTTP/1.1" 200 OK
+2026/12/02 02:05:56 INFO:     127.0.0.1:51712 - "POST /ajax-api/2.0/mlflow/runs/search HTTP/1.1" 200 OK
+2026/12/02 02:06:00 INFO:     127.0.0.1:51712 - "GET /static-files/static/js/9800.142fad26.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:06:00 INFO:     127.0.0.1:51742 - "GET /static-files/static/js/4028.889f3d43.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:06:00 INFO:     127.0.0.1:51738 - "GET /static-files/static/css/4028.24118451.chunk.css HTTP/1.1" 200 OK
+2026/12/02 02:06:00 INFO:     127.0.0.1:51712 - "GET /ajax-api/2.0/mlflow/model-versions/search?filter=name%3D%27careconnect_noshow_xgb%27&max_results=25&order_by=creation_timestamp+DESC HTTP/1.1" 200 OK
+2026/12/02 02:06:00 INFO:     127.0.0.1:51742 - "GET /ajax-api/2.0/mlflow/registered-models/get?name=careconnect_noshow_xgb HTTP/1.1" 200 OK
+2026/12/02 02:06:03 INFO:     127.0.0.1:51742 - "GET /static-files/static/css/927.f3f01f1d.chunk.css HTTP/1.1" 200 OK
+2026/12/02 02:06:03 INFO:     127.0.0.1:51712 - "GET /static-files/static/js/927.f75e32ea.chunk.js HTTP/1.1" 200 OK
+2026/12/02 02:06:03 INFO:     127.0.0.1:51712 - "GET /ajax-api/2.0/mlflow/registered-models/search?filter=&max_results=25&order_by=name+ASC HTTP/1.1" 200 OK
+saved /home/runner/work/BAN6800-Careconnect/BAN6800-Careconnect/docs/evidence/mlflow_experiment_runs.png
+saved /home/runner/work/BAN6800-Careconnect/BAN6800-Careconnect/docs/evidence/mlflow_model_registry.png
+saved /home/runner/work/BAN6800-Careconnect/BAN6800-Careconnect/docs/evidence/mlflow_registered_models.png
+2026/12/02 02:06:06 INFO:     Received SIGTERM, exiting.
+2026/12/02 02:06:06 INFO:     Terminated child process [3292]
+2026/12/02 02:06:06 INFO:     Terminated child process [3293]
+2026/12/02 02:06:06 INFO:     Terminated child process [3294]
+2026/12/02 02:06:06 INFO:     Terminated child process [3295]
+2026/12/02 02:06:06 INFO:     Waiting for child process [3292]
+2026/12/02 02:06:06 INFO:     Shutting down
+2026/12/02 02:06:06 INFO:     Shutting down
+2026/12/02 02:06:06 INFO:     Shutting down
+2026/12/02 02:06:06 INFO:     Shutting down
+2026/12/02 02:06:06 INFO:     Waiting for application shutdown.
+2026/12/02 02:06:06 INFO:     Application shutdown complete.
+2026/12/02 02:06:06 INFO:     Finished server process [3295]
+2026/12/02 02:06:06 INFO:     Waiting for application shutdown.
+2026/12/02 02:06:06 INFO:     Application shutdown complete.
+2026/12/02 02:06:06 INFO:     Finished server process [3292]
+2026/12/02 02:06:06 INFO:     Waiting for application shutdown.
+2026/12/02 02:06:06 INFO:     Application shutdown complete.
+2026/12/02 02:06:06 INFO:     Finished server process [3294]
+2026/12/02 02:06:06 INFO:     Waiting for application shutdown.
+2026/12/02 02:06:06 INFO:     Application shutdown complete.
+2026/12/02 02:06:06 INFO:     Finished server process [3293]
+2026/12/02 02:06:06 INFO:     Waiting for child process [3293]
+2026/12/02 02:06:06 INFO:     Waiting for child process [3294]
+2026/12/02 02:06:06 INFO:     Waiting for child process [3295]
+2026/12/02 02:06:06 INFO:     Stopping parent process [3289]
